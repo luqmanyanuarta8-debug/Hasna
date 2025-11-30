@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hehe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- HALAMAN 1: INPUT NAMA -->
+  <div class="page page-1 active" id="page1">
+    <div class="wrap">
+      <div class="card" role="main">
+        <h1>Masukkan Nama Lengkapmu</h1>
+
+        <label for="name">Nama</label>
+        <input id="name" type="text" placeholder="Contoh: Luqman Yanuarta" aria-label="Nama" />
+
+        <div class="row">
+          <button id="confirm" class="btn-primary">Confirm</button>
+          <button id="clear" class="btn-ghost">Clear</button>
+        </div>
+
+        <p class="small">Klik "Confirm" untuk melihat sesuatu yang menarik.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- HALAMAN 2 + 3 DALAM SATU SCROLL -->
+  <div class="page page-2" id="page2">
+    <!-- Bagian “Putar HP” -->
+    <section class="rotate-section">
+      <div class="rotate-inner">
+        <div class="rotate-icon">📱🔁</div>
+        <h2>Jika kamu menggunakan HP</h2>
+        <h2>Putar HP kamu ke mode landscape</h2>
+        <p>Untuk pengalaman yang lebih baik, gunakan HP dalam posisi mendatar.</p>
+        <span class="hint">Scroll ke bawah 👇</span>
+      </div>
+    </section>
+
+    <!-- HALAMAN 3: KARTU UCAPAN -->
+    <section class="card-section" id="cardSection">
+      <div class="big-card">
+        <div class="big-card-overlay">
+          <p class="badge">Untuk kamu</p>
+          <h2>🎉 Selamat Ulang Tahun 🎉</h2>
+          <p class="big-name" id="nameCard">Teman</p>
+          <p class="big-sub">
+            Semoga hari-harimu penuh tawa, cerita seru, dan orang-orang baik
+            di sekelilingmu.
+          </p>
+          <button id="toMessage" class="btn-primary big-btn">
+            Lanjut ✨
+          </button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- HALAMAN 4: PARAGRAF UCAPAN -->
+  <div class="page page-3" id="page3">
+    <div class="message-wrap">
+      <div class="message-card">
+        <span class="badge">Ucapan spesial</span>
+        <h2>Selamat ulang tahun, <span id="finalName">Teman</span> 🎉</h2>
+        <p>
+          Di hari yang istimewa ini, semoga setiap langkahmu menuju jalan
+          yang tepat, setiap mimpimu dipermudahkan untuk tercapai secepatnya,
+          dan setiap lelahmu diganti dengan kebahagiaan yang lebih besar.
+        </p>
+        <p>
+          Terima kasih sudah jadi pribadi yang baik, yang selalu berusaha,
+          dan nggak menyerah walaupun capek. Semoga Allah jaga kamu, menyehatkan
+          kamu, dan juga mengirimkan banyak sekali alasan untuk kamu tersenyum setiap hari.
+        </p>
+        <p>
+          Jangan lupa istirahat, jaga diri baik-baik, 
+          Jangan pernah cape jadi orang baik, dan terus jadi versi
+          terbaik dari dirimu sendiri. 🎂💕
+
+
+        </p>
+
+        <div class="message-actions">
+          <button id="backToCard" class="btn-ghost small-btn">
+            Kembali
+          </button>
+          <button id="goToSpecial" class="btn-primary small-btn">
+            Halaman spesial 🎵
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HALAMAN 5: HALAMAN SPESIAL (MENUJU LINK MUSIK) -->
+  <div class="page page-4" id="page4">
+    <div class="special-wrap">
+      <div class="special-card">
+        <span class="badge">Halaman spesial</span>
+        <h2>Coba pencet di sini</h2>
+        <p class="special-sub">
+          Pakai headset / volume naik dikit ya, biar suasana ulang tahunnya lebih kerasa. 💿
+        </p>
+
+        <button id="openExternal" class="btn-primary big-btn">
+          ▶️ Putar musik ulang tahun
+        </button>
+
+        <button id="backToMessage" class="btn-ghost small-btn">
+          Kembali
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL KONFIRMASI NAMA (HALAMAN 1) -->
+  <div id="modal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal">
+      <div class="badge">Konfirmasi</div>
+      <div>Apakah nama kamu sudah benar?</div>
+      <div id="confName" class="conf-name"></div>
+
+      <div style="display:flex;gap:10px;justify-content:center;margin-top:12px">
+        <button id="yes" class="btn-primary">Ya, sudah benar</button>
+        <button id="no" class="btn-ghost">Batal</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
